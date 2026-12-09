@@ -1,0 +1,11 @@
+.vscode/**
+.github/**
+src/**
+test/**
+out/test/**
+**/*.map
+**/*.ts
+images/screenshot-*
+tsconfig.json
+HANDOFF.md
+.gitignore
